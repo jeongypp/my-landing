@@ -13,9 +13,9 @@ export const content = {
     eyebrow: "근로 기록 아카이빙",
     title: "계약서 없이도,\n기록은 남습니다.",
     description:
-      "통화·문자·급여 내역을 한곳에 모아 두세요.",
+      "흩어진 통화·문자·급여 내역을 한곳에 모아 두세요.",
     cta: "오픈 소식 살펴보기",
-    visualLabel: "근로 기록 정리 예시",
+    visualLabel: "근로 기록 아카이빙 예",
     visualTitle: "근로 기록",
     visualSubtitle: "한곳에 정리",
     visualRows: [
